@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header com navegação -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <h2>Gaspar DEV</h2>
+          </div>
+          <ul class="nav-menu">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">Início</a>
+            </li>
+            <li class="nav-item">
+              <a href="sobre.html" class="nav-link">Sobre Mim</a>
+            </li>
+            <li class="nav-item">
+              <a href="formacao.html" class="nav-link">Formação</a>
+            </li>
+            <li class="nav-item">
+              <a href="portfolio.html" class="nav-link active">Portfólio</a>
+            </li>
+            <li class="nav-item">
+              <a href="contato.html" class="nav-link">Contato</a>
+            </li>
+          </ul>
+          <!-- Menu hambúrguer para mobile -->
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="page-title">Meus Projetos</h1>
+          <p class="page-subtitle">
+            Projetos desenvolvidos durante minha jornada de aprendizado
+          </p>
+        </div>
+      </section>
+
+      <section class="portfolio-content">
+        <div class="container">
+          <!-- Filtros de categoria -->
+          <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="web">Sites</button>
+          </div>
+
+          <!-- Grid de projetos -->
+          <div class="portfolio-grid">
+            <!-- Projeto 1 -->
+            <div class="project-card" data-category="web">
+              <div class="project-image">
+                <div class="image-placeholder">
+                  <img src="assets/parkoff.jpg" alt="ParkOff" />
+                </div>
+                <div class="project-overlay">
+                  <div class="project-actions">
+                    <a
+                      href="https://app.parkoffapp.com/"
+                      class="btn-action"
+                      target="_blank"
+                      >Ver Online</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3>ParkOff</h3>
+                <p>
+                  A ParkOff conecta motoristas à estacionamentos e serviços
+                  automotivos, oferecendo uma única plataforma para encontrar
+                  vagas, lava-jatos, oficinas, borracharias e muito mais. Tudo
+                  com praticidade e economia, ajudando você a cuidar do seu
+                  veículo com facilidade e eficiência.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">ChakraUI</span>
+                  <span class="tag">NestJS</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">React Native</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Amazon Web Services</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 João Vitor Gaspar. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header com navegação -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <h2>Gaspar DEV</h2>
+          </div>
+          <ul class="nav-menu">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">Início</a>
+            </li>
+            <li class="nav-item">
+              <a href="sobre.html" class="nav-link">Sobre Mim</a>
+            </li>
+            <li class="nav-item">
+              <a href="formacao.html" class="nav-link">Formação</a>
+            </li>
+            <li class="nav-item">
+              <a href="portfolio.html" class="nav-link">Portfólio</a>
+            </li>
+            <li class="nav-item">
+              <a href="contato.html" class="nav-link active">Contato</a>
+            </li>
+          </ul>
+          <!-- Menu hambúrguer para mobile -->
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="page-title">Entre em Contato</h1>
+          <p class="page-subtitle">
+            Vamos conversar sobre oportunidades e projetos
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-content">
+        <div class="container">
+          <div class="contact-grid">
+            <!-- Informações de contato -->
+            <div class="contact-info">
+              <h2>Vamos nos conectar!</h2>
+              <p>
+                Estou sempre aberto a novas oportunidades, colaborações e
+                conversas interessantes sobre tecnologia e desenvolvimento web.
+              </p>
+
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <div class="method-icon">📧</div>
+                  <div class="method-content">
+                    <h3>Email</h3>
+                    <p>joao.vgasparr@gmail.com</p>
+                    <small>Respondo em até 24 horas</small>
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="method-icon">📱</div>
+                  <div class="method-content">
+                    <h3>WhatsApp</h3>
+                    <p>(47) 99113-2562</p>
+                    <small>Disponível das 9h às 18h</small>
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="method-icon">💼</div>
+                  <div class="method-content">
+                    <h3>LinkedIn</h3>
+                    <p>https://www.linkedin.com/in/joao-vgaspar/</p>
+                    <small>Vamos nos conectar!</small>
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="method-icon">💻</div>
+                  <div class="method-content">
+                    <h3>GitHub</h3>
+                    <p>https://github.com/joaogasparr</p>
+                    <small>Confira meus projetos</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="availability">
+                <h3>Disponibilidade</h3>
+                <div class="availability-status">
+                  <span class="status-indicator available"></span>
+                  <span>Disponível para novos projetos</span>
+                </div>
+                <p>
+                  Entre em contato para discutirmos sua ideia e avaliarmos como
+                  posso ajudá-lo a tirá-la do papel.
+                </p>
+              </div>
+            </div>
+
+            <!-- Formulário de contato -->
+            <div class="contact-form-container">
+              <form class="contact-form" id="contactForm">
+                <h2>Envie uma Mensagem</h2>
+                <p>
+                  Preencha o formulário abaixo e entrarei em contato em breve.
+                </p>
+
+                <div class="form-group">
+                  <label for="nome">Nome Completo *</label>
+                  <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    required
+                    placeholder="Seu nome completo"
+                    class="form-input"
+                  />
+                  <span class="error-message" id="nomeError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="seu@email.com"
+                    class="form-input"
+                  />
+                  <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="assunto">Assunto</label>
+                  <select id="assunto" name="assunto" class="form-input">
+                    <option value="">Selecione um assunto</option>
+                    <option value="oportunidade">
+                      Oportunidade de Trabalho
+                    </option>
+                    <option value="projeto">Projeto Freelance</option>
+                    <option value="colaboracao">Colaboração</option>
+                    <option value="duvida">Dúvida Técnica</option>
+                    <option value="outro">Outro</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="mensagem">Mensagem *</label>
+                  <textarea
+                    id="mensagem"
+                    name="mensagem"
+                    required
+                    placeholder="Escreva sua mensagem aqui..."
+                    class="form-input"
+                    rows="6"
+                  ></textarea>
+                  <span class="error-message" id="mensagemError"></span>
+                  <small class="char-counter">
+                    <span id="charCount">0</span>/500 caracteres
+                  </small>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary" id="submitBtn">
+                    <span class="btn-text">Enviar Mensagem</span>
+                    <span class="btn-loading" style="display: none"
+                      >Enviando...</span
+                    >
+                  </button>
+                  <button type="reset" class="btn btn-secondary">Limpar</button>
+                </div>
+
+                <!-- Mensagem de sucesso/erro -->
+                <div
+                  class="form-message"
+                  id="formMessage"
+                  style="display: none"
+                >
+                  <div class="message-content">
+                    <span class="message-icon"></span>
+                    <span class="message-text"></span>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 João Vitor Gaspar. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
